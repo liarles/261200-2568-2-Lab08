@@ -22,7 +22,7 @@ public class Bob implements Runnable{
         bob.speed(1);
         bob.down();
         for(int j = 0; j < 36; j++){
-            for (int i = 0; i < 100; i++) {
+            for (int i = 0; i < 150; i++) {
                 bob.down();
                 bob.forward(5);
                 bob.width(4);
@@ -40,4 +40,5 @@ public class Bob implements Runnable{
 
 
 }
+
 
