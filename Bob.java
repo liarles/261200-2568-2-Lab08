@@ -26,13 +26,10 @@ public class Bob implements Runnable{
                 bob.down();
                 bob.forward(5);
                 bob.width(4);
-//            bob.left(5);
                 if (i % (150 / 3) == 0) {
                     bob.left(120);
                     bob.dot(dot, 20);
                 }
-//            if(i%10==0)
-//                bob.dot("red",i*0.2);
             }
             bob.left(10);
         }
@@ -43,3 +40,4 @@ public class Bob implements Runnable{
 
 
 }
+
